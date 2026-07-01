@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0023/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0023/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 胎藏金剛教法名號
+  identifiers:
+    krp: KR6j0023
+    cbeta: T18n0864B
+    cbeta_old_id: T18n0864B
+    authorityid: CA0001745
+    json_key: T0864B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0864B.xml
+    old_id: T18n0864B
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0023_000-T.yaml, hash: 'sha256:1d182314925257df128a85dd93b14daea042ee446386aa086bb7e58ebd97d493'}
+  - {seq: 1, filename: KR6j0023_001-T.yaml, hash: 'sha256:834759c7ce52ba3f23e5f0f0459e76cbe0ebaa561de59c9814b5d5921095e7a0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0023_000-T.markers.yaml, hash: 'sha256:9308d386ed5dc345d4c5d3d0056e6e5b7ded5309bca5af1ab97bd477a18cf0e5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0023_001-T.markers.yaml, hash: 'sha256:0bfd683df039cf928d98795ddfa6a674015d62d5f874c98fc1da581f679cc317'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0023_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2667
+  label: 胎藏金剛教法名號
+  type: juan
+  level: 1
+hash: sha256:f319b2394df0f1543b6cd80b3415ae8a9a69ac80b030e5496d34d444385cdd2b
