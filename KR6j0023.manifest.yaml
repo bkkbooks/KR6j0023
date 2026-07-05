@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0023_000.yaml, hash: 'sha256:1d182314925257df128a85dd93b14daea042ee446386aa086bb7e58ebd97d493'}
-  - {seq: 1, filename: KR6j0023_001.yaml, hash: 'sha256:599afba734171598d388ff5527cc7830941f84b6fc8e75beae1dc40076457525'}
+  - {seq: 1, filename: KR6j0023_001.yaml, hash: 'sha256:834759c7ce52ba3f23e5f0f0459e76cbe0ebaa561de59c9814b5d5921095e7a0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0023_001.markers.yaml, hash: 'sha256:bd9408b0a45889161318531b37b03ec5d1d781f0f985a1120a1aa6e28bb26ea0'}
+  - {seq: 0, role: markers, filename: assets/KR6j0023_000.markers.yaml, hash: 'sha256:b7a1341392f87c2b1e0c8ca35ba836603dfd1815c616b94e73de9e642b98295e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0023_001.markers.yaml, hash: 'sha256:c10729b6fe87e7a3a3fb4dc2302ec8eab15d05213e2983a33dfe2d09e3c895c0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 胎藏金剛教法名號
   type: juan
   level: 1
-hash: sha256:e3575b0991b700308d4b33a08d099b85396c97d7f0ddffb32654f6f14e91d444
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e9b49972565561a77c5fce2bc6053d1e31520162381c4f471aea9e89724a81b0
